@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="180mm" height="55mm" viewBox="0 0 900 275" role="img"
+     aria-labelledby="title description" font-family="Arial, sans-serif"
+     font-size="16" fill="#162f3a" stroke-linejoin="round">
+  <title id="title">Pixel overlap in binary segmentation</title>
+  <desc id="description">Conceptual masks on the same grid. Matched foreground pixels are grey. Orange minus signs show missed pixels in the reference only. Green plus signs show extra pixels in the prediction only. Dark pixels are background in both masks. The Dice score uses twice the matched count divided by twice that count plus the missed and extra counts.</desc>
+  <defs>
+    <rect id="field" width="144" height="144" fill="#102039"/>
+    <path id="grid" d="M18 0V144M36 0V144M54 0V144M72 0V144M90 0V144M108 0V144M126 0V144
+                        M0 18H144M0 36H144M0 54H144M0 72H144M0 90H144M0 108H144M0 126H144"
+          stroke="#789099" stroke-width="1" stroke-opacity=".65" fill="none"/>
+    <path id="reference-area" d="M54 18H90V36H108V72H90V108H72V126H36V108H18V54H36V36H54Z"/>
+    <path id="predicted-area" d="M72 18H108V36H126V72H108V90H90V108H72V126H36V108H18V90H36V54H54V36H72Z"/>
+    <g id="missed">
+      <rect width="18" height="18" fill="#ffad54"/>
+      <path d="M4 9H14" stroke="#61350a" stroke-width="2.2"/>
+    </g>
+    <g id="extra">
+      <rect width="18" height="18" fill="#4ce0c3"/>
+      <path d="M4 9H14M9 4V14" stroke="#104039" stroke-width="2.2"/>
+    </g>
+  </defs>
+  <rect width="900" height="275" fill="#fff"/>
+  <g id="headings" font-weight="bold">
+    <g font-size="22">
+      <text x="10" y="27">a</text><text x="357" y="27">b</text><text x="675" y="27">c</text>
+    </g>
+    <g font-size="18">
+      <text x="36" y="27">Masks on a shared grid</text>
+      <text x="383" y="27">Classify each pixel</text>
+      <text x="701" y="27">Measure overlap</text>
+    </g>
+  </g>
+  <g id="masks" fill="#e2efea">
+    <g fill="#162f3a" text-anchor="middle">
+      <text x="82" y="59">Reference</text>
+      <text x="250" y="59">Prediction</text>
+    </g>
+    <g id="reference" transform="translate(10 72)">
+      <use xlink:href="#field"/><use xlink:href="#reference-area"/><use xlink:href="#grid"/>
+    </g>
+    <g id="prediction" transform="translate(178 72)">
+      <use xlink:href="#field"/><use xlink:href="#predicted-area"/><use xlink:href="#grid"/>
+    </g>
+  </g>
+  <g id="pixel-classes">
+    <text x="429" y="59" text-anchor="middle">Overlay</text>
+    <g id="overlay" transform="translate(357 72)">
+      <use xlink:href="#field"/>
+      <use xlink:href="#reference-area" fill="#b7cad2"/>
+      <use xlink:href="#missed" x="54" y="18"/><use xlink:href="#extra" x="90" y="18"/>
+      <use xlink:href="#missed" x="36" y="36"/><use xlink:href="#extra" x="108" y="36"/>
+      <use xlink:href="#missed" x="18" y="54"/><use xlink:href="#extra" x="108" y="54"/>
+      <use xlink:href="#missed" x="18" y="72"/><use xlink:href="#extra" x="90" y="72"/>
+      <use xlink:href="#grid"/>
+    </g>
+    <g id="key" transform="translate(518 84)">
+      <rect width="18" height="18" fill="#b7cad2"/>
+      <use xlink:href="#missed" y="34"/>
+      <use xlink:href="#extra" y="68"/>
+      <rect y="102" width="18" height="18" fill="#102039"/>
+      <g font-weight="bold">
+        <text x="25" y="15">TP</text><text x="25" y="49">FN</text>
+        <text x="25" y="83">FP</text><text x="25" y="117">TN</text>
+      </g>
+      <text x="53" y="15">Matched</text><text x="53" y="49">Missed</text>
+      <text x="53" y="83">Extra</text><text x="53" y="117">Neither</text>
+    </g>
+  </g>
+  <g id="dice" text-anchor="middle">
+    <text x="780" y="93" font-weight="bold" font-size="18">Pixel Dice</text>
+    <g font-size="21">
+      <text x="780" y="134">2 TP</text>
+      <path d="M689 146H871" fill="none" stroke="#162f3a" stroke-width="1.6"/>
+      <text x="780" y="174">2 TP + FN + FP</text>
+    </g>
+  </g>
+  <g id="note">
+    <path d="M10 233H890" stroke="#8ba3ab" stroke-width="1.3"/>
+    <text x="10" y="260" font-size="15" font-style="italic">Conceptual illustration · Binary segmentation</text>
+    <text x="890" y="260" text-anchor="end">Correct background pixels (TN) do not enter the Dice score</text>
+  </g>
+</svg>

@@ -1,9 +1,15 @@
 ---
 name: author-scientific-figures
-description: 按论文方向、核心贡献与数据类型设计、绘制或审核科研方法图、图文摘要、机制图、实验与统计结果图、组图及图注。用于学科风格选择、查找原论文图例、整合插画和真实数据、减少模板感和 AI 感、局部重画、核验投稿版式。
+description: 按研究方向和证据设计、绘制、修改或审核方法图、实验图、统计结果图、图文摘要及图注。Design and review scientific figures, methods diagrams, quantitative plots, graphical abstracts and captions across disciplines. Choose figures for the research question, verify the evidence and check the final layout.
 ---
 
 # 科研论文绘图与审图
+
+[English guide](references/en/guide.md) · [方法与结果图画廊](references/gallery.md) · [English gallery](references/en/gallery.md) · [依赖与工具分工 / Tools](OPEN_SOURCE.md)
+
+Match the user's language and the requested figure language separately. For English tasks, use the [English instructions](references/en/guide.md) and the linked English references. The [gallery script](scripts/results.py) uses teaching examples only. Never substitute those values for study observations.
+
+需要挑选或复刻版式时，可先查看画廊的成对图例，按研究内容替换素材与变量。示例代码独立运行，只有复现示例或预检 PDF 才需要对应的依赖。不要把教学数据混入论文。
 
 用读者能独立核查的视觉证据回答研究问题。把字体、变量含义、比较基准和证据标准贯彻到整篇论文，保留每种学科惯用的表达。可单独使用，也可配合作者的论文写作规范。用户指明的版式、任务范围与已确认内容优先。投稿要求按目标期刊的现行规定核实，遇到冲突说明区别并给出可用版本。
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "科研论文绘图与审图"
-  short_description: "按研究方向和论文主张选择方法图与结果图风格，整合插画、实测数据和矢量排版"
-  default_prompt: "使用 $author-scientific-figures 先判断论文方向和核心贡献，参考同领域论文分别选择方法图与结果图的画法，按最终栏宽核验并提供可编辑审阅稿。"
+  display_name: "科研绘图 · Scientific Figures"
+  short_description: "按研究方向设计与核查方法图和结果图 · Design and review figures by field"
+  default_prompt: "使用 $author-scientific-figures 根据研究问题和同领域论文设计方法图与结果图，并按最终栏宽核查。Design methods and results figures for this study and check them at print size."

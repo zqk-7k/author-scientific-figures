@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="180mm" height="58mm" viewBox="0 0 900 290" role="img"
+     aria-labelledby="title description" font-family="Arial, sans-serif"
+     font-size="16" fill="#162f3a" stroke-linejoin="round">
+  <title id="title">Four-fold grouped cross-validation for paired regression errors</title>
+  <desc id="description">Twelve groups have sixteen observations each. Every fold excludes three whole groups from fitting both models. For each of these groups the same sixteen observed outcomes are paired with held-out predictions from a linear and a quadratic model. The paired difference is the group's mean absolute error for the quadratic model minus that for the linear model. The design is illustrative. No scores are plotted.</desc>
+  <defs>
+    <pattern id="hatching" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#fce6d7"/>
+      <path d="M-1 1L1-1M0 7L7 0M6 8L8 6" stroke="#ad421f" stroke-width="1.7"/>
+    </pattern>
+    <g id="fit-triple" stroke="#498493" fill="#add7dc" stroke-width="1">
+      <rect width="30" height="26"/><rect x="33" width="30" height="26"/><rect x="66" width="30" height="26"/>
+    </g>
+    <g id="test-triple" stroke="#9a401f" fill="url(#hatching)" stroke-width="1.5">
+      <rect width="30" height="26"/><rect x="33" width="30" height="26"/><rect x="66" width="30" height="26"/>
+    </g>
+    <g id="sixteen-observations" stroke="#456776" stroke-width="1">
+      <rect width="272" height="21"/>
+      <path d="M17 0V21M34 0V21M51 0V21M68 0V21M85 0V21M102 0V21M119 0V21M136 0V21M153 0V21M170 0V21M187 0V21M204 0V21M221 0V21M238 0V21M255 0V21" fill="none"/>
+    </g>
+  </defs>
+  <rect width="900" height="290" fill="#fff"/>
+  <g id="headings" font-weight="bold">
+    <g font-size="22"><text x="10" y="27">a</text><text x="490" y="27">b</text></g>
+    <g font-size="18"><text x="36" y="27">Four-fold split by group</text><text x="516" y="27">Pair predictions within each test group</text></g>
+  </g>
+  <g id="split-key">
+    <rect x="328" y="13" width="18" height="14" fill="#add7dc" stroke="#498493"/>
+    <text x="353" y="26">Fit</text>
+    <rect x="392" y="13" width="18" height="14" fill="url(#hatching)" stroke="#9a401f" stroke-width="1.5"/>
+    <text x="417" y="26">Test</text>
+  </g>
+  <g id="groups">
+    <text x="10" y="67" font-size="15" font-weight="bold">Fold</text>
+    <g font-size="15" text-anchor="middle">
+      <text x="69" y="67">01</text><text x="102" y="67">02</text><text x="135" y="67">03</text>
+      <text x="171" y="67">04</text><text x="204" y="67">05</text><text x="237" y="67">06</text>
+      <text x="273" y="67">07</text><text x="306" y="67">08</text><text x="339" y="67">09</text>
+      <text x="375" y="67">10</text><text x="408" y="67">11</text><text x="441" y="67">12</text>
+    </g>
+    <g font-weight="bold" text-anchor="middle">
+      <text x="26" y="95">1</text><text x="26" y="129">2</text>
+      <text x="26" y="163">3</text><text x="26" y="197">4</text>
+    </g>
+    <g id="fold-1" transform="translate(54 76)">
+      <use xlink:href="#test-triple"/><use xlink:href="#fit-triple" x="102"/>
+      <use xlink:href="#fit-triple" x="204"/><use xlink:href="#fit-triple" x="306"/>
+    </g>
+    <g id="fold-2" transform="translate(54 110)">
+      <use xlink:href="#fit-triple"/><use xlink:href="#test-triple" x="102"/>
+      <use xlink:href="#fit-triple" x="204"/><use xlink:href="#fit-triple" x="306"/>
+    </g>
+    <g id="fold-3" transform="translate(54 144)">
+      <use xlink:href="#fit-triple"/><use xlink:href="#fit-triple" x="102"/>
+      <use xlink:href="#test-triple" x="204"/><use xlink:href="#fit-triple" x="306"/>
+    </g>
+    <g id="fold-4" transform="translate(54 178)">
+      <use xlink:href="#fit-triple"/><use xlink:href="#fit-triple" x="102"/>
+      <use xlink:href="#fit-triple" x="204"/><use xlink:href="#test-triple" x="306"/>
+    </g>
+    <text x="255" y="232" text-anchor="middle">Fit on 9 groups and test on 3 per fold</text>
+  </g>
+  <path d="M473 45V235" stroke="#b2c4cc" stroke-width="1.2"/>
+  <g id="held-out-observations">
+    <text x="751" y="57" text-anchor="middle" font-size="15">16 observations in the same order</text>
+    <path d="M615 71V65H887V71" fill="none" stroke="#50717c" stroke-width="1.3"/>
+    <text x="490" y="92">Observed</text>
+    <text x="490" y="124">Linear (A)</text>
+    <text x="490" y="156">Quadratic (B)</text>
+    <g transform="translate(615 76)">
+      <use xlink:href="#sixteen-observations" fill="#f0f4f5"/>
+      <use xlink:href="#sixteen-observations" y="32" fill="#bfdce2"/>
+      <use xlink:href="#sixteen-observations" y="64" fill="#bfdce2"/>
+      <g id="matched-observation">
+        <rect x="135" y="-4" width="19" height="93" fill="#fff" stroke="#963715" stroke-width="2"/>
+        <path d="M136 0h17v21h-17ZM136 32h17v21h-17ZM136 64h17v21h-17Z" fill="#e8a476" stroke="#963715"/>
+      </g>
+    </g>
+  </g>
+  <g id="paired-difference" text-anchor="middle">
+    <text x="688" y="199" font-size="20" font-weight="bold">ΔMAE = MAE(B) − MAE(A)</text>
+    <text x="688" y="232">One paired difference per group</text>
+  </g>
+  <g id="design-note">
+    <path d="M10 248H889" stroke="#8ba3ab" stroke-width="1.3"/>
+    <text x="10" y="275" font-size="15" font-style="italic">Illustrative design · Each group is held out once</text>
+    <text x="889" y="275" text-anchor="end">MAE denotes mean absolute error</text>
+  </g>
+</svg>

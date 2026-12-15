@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="72mm" viewBox="0 0 900 360"
+  role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" font-size="16"
+  fill="#142f3d" stroke-linejoin="round">
+  <title id="title">Illustrative flower measurements in the Iris dataset</title>
+  <desc id="desc">An iris with an upright petal and a drooping sepal. Dimension lines illustrate length and width for both organs. Each observation has four measurements in centimetres and a species label. The drawing is conceptual.</desc>
+  <rect width="900" height="360" fill="white"/>
+  <g id="headings" font-size="18" font-weight="bold">
+    <text x="10" y="26" font-size="22">a</text><text x="36" y="26">Floral organs</text>
+    <text x="325" y="26" font-size="22">b</text><text x="352" y="26">Four dimensions</text>
+    <text x="631" y="26" font-size="22">c</text><text x="658" y="26">Recorded features</text>
+  </g>
+  <g id="flower" transform="translate(142,183)">
+    <g id="foliage" stroke="#34665b" stroke-width="1.5">
+      <path d="M-3 13 Q-6 58 -12 114 L-1 114 Q5 63 7 12Z" fill="#689b7f"/>
+      <path d="M-4 107 Q-40 65 -83 46 Q-56 78 -18 107 L-8 114Z" fill="#a1bea0"/>
+      <path d="M-7 112 Q5 63 43 51 Q18 66 2 114Z" fill="#85b497"/>
+      <path d="M-16 -7 Q-19 12 -9 26 Q-5 32 3 33 Q17 24 14 -7Z" fill="#c3d1a7"/>
+      <path d="M-3 24 L-1 9 M-11 108 L-65 61 M-2 95 Q3 86 16 73" stroke-width="1" fill="none"/>
+    </g>
+    <g id="upright-petals" stroke="#544782" stroke-width="1.7">
+      <path d="M-2 2 C-21 -13 -47 -26 -51 -57 C-54 -82 -66 -87 -52 -98 Q-47 -107 -34 -98 C-2 -94 5 -51 5 -21Z" fill="#b9b0db"/>
+      <path d="M3 4 C3 -24 5 -66 39 -90 C50 -99 59 -92 58 -81 C66 -66 44 -56 43 -36 Q36 -10 3 4Z" fill="#aba3d8"/>
+      <path d="M-2 3 C-18 -8 -12 -41 -27 -72 C-41 -98 -25 -121 -8 -120 C-1 -132 11 -126 17 -119 C37 -121 44 -94 29 -72 Q9 -48 7 -10 L3 3Z" fill="#d9d3ef"/>
+      <g fill="none" stroke="#8e80bd" stroke-width="1.3" stroke-linecap="round">
+        <path d="M1 -18 Q7 -60 -5 -110 M-4 -24 Q-5 -60 -21 -94 M6 -28 Q9 -67 24 -96 M2 -55 L8 -112"/>
+        <path d="M-20 -24 Q-34 -57 -42 -83 M27 -26 Q29 -56 46 -77"/>
+      </g>
+    </g>
+    <g id="drooping-sepals" stroke="#493b77" stroke-width="1.65">
+      <path d="M1 -1 C-26 -39 -84 -47 -104 -22 Q-113 -16 -101 -8 C-98 16 -63 2 -49 -4 Q-22 -13 -4 10Z" fill="#8072b6"/>
+      <path d="M-3 2 C18 -31 72 -41 99 -21 Q113 -14 108 -3 C115 17 98 21 83 13 Q54 -7 23 1 Q9 4 1 12Z" fill="#7869b4"/>
+      <path d="M-3 0 C-29 -6 -50 -25 -76 -16 C-53 -29 -14 -18 1 -6Z M2 -2 C20 -15 54 -29 77 -15 C45 -22 22 -3 1 7Z" fill="#f6e9cf" stroke-width="1"/>
+      <path d="M-4 -2 C-2 6 -27 9 -40 27 C-50 41 -40 56 -21 56 Q-8 73 6 60 C27 69 42 50 34 33 C29 13 6 8 8 -2Z" fill="#66529d"/>
+      <path d="M-3 1 C-5 11 -21 18 -23 33 Q-14 26 -10 37 L-3 28 L2 36 Q8 27 17 35 C12 19 5 17 5 2Z" fill="#fcf7f0" stroke="#dad3eb"/>
+      <path d="M1 5 Q-6 15 -4 30 M-11 -6 Q-36 -20 -54 -17 M10 -5 Q38 -19 60 -17" stroke="#edb02f" stroke-width="4.8" stroke-linecap="round" fill="none"/>
+      <g fill="none" stroke="#473873" stroke-width="1">
+        <path d="M-23 18 L-35 38 M-15 26 L-24 47 M-9 34 L-10 52 M3 33 L9 52 M11 24 L25 45 M17 20 L29 33"/>
+      </g>
+    </g>
+    <circle cx="0" cy="-2" r="6" fill="#edb02f"/>
+  </g>
+  <g id="callouts">
+    <path d="M162 88H210L227 73H245 M158 225H211L225 242H242" stroke="#263d51" fill="none" stroke-width="1.3"/>
+    <text x="250" y="78">Petal</text><text x="247" y="248">Sepal</text>
+  </g>
+  <g id="measurements">
+    <g stroke="#5c4e91" stroke-width="1.6" fill="#dcd7ef">
+      <path d="M395 207Q390 176 370 142C356 119 350 91 362 80C375 62 389 69 394 66Q407 61 417 72C438 75 446 104 438 125Q425 151 410 174L405 207Z"/>
+      <path d="M400 206Q399 135 400 85 M401 158Q402 116 424 92 M397 161Q383 119 372 94" fill="none" stroke="#afa4d4" stroke-width="1.1"/>
+      <path d="M535 207C523 156 481 133 492 91Q498 68 516 70 Q525 55 540 68 Q558 58 567 74 C600 78 589 121 568 143 Q547 170 545 207Z" fill="#9589c6"/>
+      <path d="M540 192Q528 141 511 116 L533 130 L542 107 L545 129 L566 111Q547 148 540 192Z" fill="#faf6ef" stroke-width="1"/>
+      <path d="M540 180L540 125" stroke="#e3a527" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g fill="none" stroke="#385767" stroke-width="1.2">
+      <path d="M347 65V207 M342 65H352 M342 207H352 M357 223H441 M357 218V228 M441 218V228"/>
+      <path d="M481 64V207 M476 64H486 M476 207H486 M490 223H586 M490 218V228 M586 218V228"/>
+    </g>
+    <g text-anchor="middle" font-style="italic" font-family="Georgia, serif" font-size="18">
+      <text x="333" y="143">L</text><text x="399" y="245">W</text>
+      <text x="467" y="143">L</text><text x="538" y="245">W</text>
+    </g>
+    <g text-anchor="middle" font-weight="bold"><text x="400" y="276">Petal</text><text x="540" y="276">Sepal</text></g>
+  </g>
+  <g id="feature-key" transform="translate(640 72)">
+    <path d="M0 0H245 M0 92H245 M0 199H245" stroke="#85a2ac" stroke-width="1.3"/>
+    <g font-weight="bold">
+      <text x="0" y="29">Organ</text><text x="97" y="29">Length</text><text x="184" y="29">Width</text>
+      <text x="0" y="125">Species</text><text x="178" y="125">Count</text>
+    </g>
+    <path d="M0 38H245 M0 135H245" stroke="#cad8dc"/>
+    <text x="0" y="59">Petal</text><text x="0" y="82">Sepal</text>
+    <g text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic">
+      <text x="124" y="59">Lₚ</text><text x="207" y="59">Wₚ</text>
+      <text x="124" y="82">Lₛ</text><text x="207" y="82">Wₛ</text>
+    </g>
+    <g transform="translate(6,151)">
+      <circle r="5" fill="#007b77"/><path d="M0 12l6 11h-12Z" fill="#bb4b22"/>
+      <rect x="-5" y="31" width="10" height="10" fill="#59478c"/>
+      <g font-style="italic"><text x="15" y="5">I. setosa</text><text x="15" y="23">I. versicolor</text><text x="15" y="41">I. virginica</text></g>
+      <g text-anchor="middle"><text x="196" y="5">50</text><text x="196" y="23">50</text><text x="196" y="41">50</text></g>
+    </g>
+  </g>
+  <g id="note" fill="#425f6e" font-size="15">
+    <path d="M10 311H890" stroke="#8ba3ab" stroke-width="1.3"/>
+    <text x="10" y="337" font-style="italic">Illustrative anatomy · Not to scale</text>
+    <text x="890" y="337" text-anchor="end">Iris dataset · 150 observations · Measurements in cm</text>
+  </g>
+</svg>

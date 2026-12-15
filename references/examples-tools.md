@@ -31,7 +31,11 @@
 | [RamanSPy](https://pmc.ncbi.nlm.nih.gov/articles/PMC11140669/) | 图 1 | 从方法流程中识别操作层次，按本研究保留必要节点 |
 | [Blake 等，食管拉曼多中心研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC11523930/) | 图 1 | 比较分组均值和变异，核对预处理和单位后再考虑迁移 |
 
-## 开源仓库与实例索引
+## 直接调用的开源库
+
+[结果图脚本](../scripts/results.py) 调用 NumPy、SciPy、Matplotlib、scikit-learn 和 scikit-image。[PDF 预检](../scripts/preflight.py) 调用 PyMuPDF。见 [工具分工与上游项目](../OPEN_SOURCE.md) 和 [画廊](gallery.md)。
+
+## 可选工具与实例索引
 
 按需要选用。先看维护状态、示例、许可、依赖与本地环境。公开仓库内的论文插图、字体、数据和代码可能适用不同许可。不要把使用工具的授权等同于上传稿件、花费 API 额度或发布数据的授权。
 

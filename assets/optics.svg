@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="180mm" height="65mm" viewBox="0 0 900 325" role="img"
+     aria-labelledby="title description" font-family="Arial, sans-serif"
+     font-size="16" fill="#162f3a" stroke-linejoin="round">
+  <title id="title">Single-beam transmission spectrophotometry</title>
+  <desc id="description">A transmission grating disperses light from a collimated broadband source. A lens brings different wavelengths to distinct positions on a slit plane. One band is transmitted. Matched blank and sample cuvettes occupy the same beam path in successive scans. Absorbance at each wavelength is the base-ten logarithm of the blank intensity divided by the sample intensity. This is an illustrative schematic of one diffraction order.</desc>
+  <defs>
+    <g id="lens">
+      <path fill="#e1f2f7" stroke="#2a6274" stroke-width="1.5" d="M0-50Q-19 0 0 50Q19 0 0-50Z"/>
+      <path d="M-1-37Q-11-4-3 29" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- Each cuvette occupies the same location during its scan. -->
+    <g id="cell" stroke="#416371" stroke-width="1.4">
+      <path d="M-25 8L-13 0H25V69L13 77H-25Z" fill="#f7fbfc"/>
+      <path d="M-22 28L-12 21H22V67L12 74H-22Z" fill="currentColor" stroke="none"/>
+      <path d="M-22 28L-12 21H22L12 28Z" stroke="#457987" stroke-width="0.9" fill="#fff" fill-opacity=".4"/>
+      <path d="M13 8L25 0V69L13 77Z" fill="#235361" fill-opacity=".12"/>
+      <path d="M-25 8H13M-13 1V20" fill="none"/>
+      <path d="M-19 12V69M8 12V69" stroke="#fff" stroke-width="2.7" opacity=".84"/>
+      <path d="M-17 5L-12 2H17L12 5Z" stroke-width=".8" fill="#d8e9ed"/>
+    </g>
+  </defs>
+  <rect width="900" height="325" fill="#fff"/>
+  <g id="headings" font-weight="bold">
+    <g font-size="22"><text x="10" y="27">a</text><text x="444" y="27">b</text><text x="697" y="27">c</text></g>
+    <g font-size="18"><text x="36" y="27">Wavelength selection</text><text x="470" y="27">Sequential scans</text><text x="723" y="27">Absorbance</text></g>
+  </g>
+  <g id="lamp-and-collimation">
+    <g id="lamp" transform="translate(64 250) rotate(-30) scale(.84)">
+      <path d="M-19-13Q-14-13-10-19C8-39 35-22 35 0S8 39-10 19Q-14 13-19 13Z" stroke="#356273" stroke-width="1.6" fill="#fff8df"/>
+      <path fill="none" stroke="#b78b40" stroke-width="1.4" d="M-19-5L-2-10M-19 5L-2 10"/>
+      <path d="M-2-10L2-8L-2-5L2-2L-2 1L2 4L-2 7L2 10" fill="none" stroke="#b55521" stroke-width="2"/>
+      <path d="M-17-12H-37L-43-7V7L-37 12H-17Z" fill="#204657"/>
+      <path d="M-23-11V11M-29-11V11M-35-11V11" stroke="#90b4bd" stroke-width="2"/>
+    </g>
+    <path d="M65 250L116 206L206 154V182L128 227Z" fill="#ffda80" fill-opacity=".72"/>
+    <path d="M65 250L116 206L206 154M65 250L128 227L206 182" fill="none" stroke="#b78b40" stroke-width="1.1"/>
+    <use xlink:href="#lens" transform="translate(122 216.5) rotate(-30) scale(.77 .65)"/>
+    <path d="M152 193L164 192L158 202Z" fill="#735626"/>
+    <g id="grating">
+      <rect x="200" y="130" width="11" height="76" fill="#dee9eb" stroke="#285769" stroke-width="1.5"/>
+      <path d="M209 133V204" stroke="#194754" stroke-width="5" stroke-dasharray="1.5 2.8"/>
+    </g>
+  </g>
+  <g id="dispersed-light">
+    <use xlink:href="#lens" x="295" y="168"/>
+    <g fill-opacity=".39" stroke-width=".95">
+      <path d="M212 154L295 138L377 135L295 166L212 182Z" fill="#7974b4" stroke="#6956ad"/>
+      <path d="M212 154L295 146L377 152L295 174L212 182Z" fill="#3c94d5" stroke="#2774b1"/>
+      <path d="M212 154L295 172L377 204L295 200L212 182Z" fill="#d05538" stroke="#bd492c"/>
+      <path d="M212 154L295 163L377 186L295 191L212 182Z" fill="#f2ad43" stroke="#c7862d"/>
+      <path d="M212 154H295L379 168L295 182H212Z" fill="#26aa8e" stroke="#087863"/>
+    </g>
+    <g fill="none" stroke-width="1.6">
+      <path d="M213 168L377 135" stroke="#63549e"/>
+      <path d="M213 168L377 204" stroke="#b54325"/>
+      <path d="M213 168H379" stroke="#087863"/>
+    </g>
+    <path id="exit-slit" fill="#213f4e" d="M376 119H384V164H376ZM376 172H384V217H376Z"/>
+  </g>
+  <g id="scan-position">
+    <use xlink:href="#lens" transform="translate(425 168) scale(.65 .6)"/>
+    <use xlink:href="#cell" x="524" y="46" color="#c0dde5"/>
+    <use xlink:href="#cell" x="524" y="134" color="#77bcc7"/>
+    <path d="M379 168L425 159H501V177H425Z" fill="#65c5a1" fill-opacity=".6"/>
+    <path d="M499 159H610V177H499Z" fill="#65c5a1" fill-opacity=".3"/>
+    <path d="M379 168L425 159H499M379 168L425 177H499M379 168H499" stroke="#11846d" fill="none" stroke-width="1.3"/>
+    <path d="M499 168H610" stroke="#11846d" fill="none" stroke-width="1.3" opacity=".85"/>
+    <path fill="#135a48" d="M454 163L465 168L454 173ZM577 163L588 168L577 173Z"/>
+    <g id="exchange" fill="#a14320">
+      <path d="M566 91V138" stroke="#a14320" stroke-width="1.6"/>
+      <path d="M561 94L566 84L571 94ZM561 135L566 145L571 135Z"/>
+    </g>
+    <text x="580" y="90">Blank</text>
+    <text x="580" y="120" fill="#963715" font-size="15" font-style="italic">Exchange</text>
+    <g id="detector" stroke="#244452" stroke-width="1.6">
+      <path d="M626 152H663M626 183H663" stroke-width="3"/>
+      <path d="M613 144L632 150V186L613 192Z" fill="#e1edf1"/>
+      <path d="M614 145V191" stroke="#315c6d" stroke-width="9"/>
+      <path d="M610 151V185" stroke="#bbdfe6" stroke-width="3"/>
+      <rect x="625" y="141" width="18" height="54" fill="#315c6d"/>
+      <path d="M629 145V191M639 145V191" stroke="#95bfcc"/>
+    </g>
+  </g>
+  <g id="labels" text-anchor="middle">
+    <g fill="none" stroke="#71929e" stroke-width="1.25">
+      <path d="M60 174V218M145 246L135 232M190 97L204 122M295 97V111M380 97V112M425 230V206M521 239V219M627 239V202"/>
+    </g>
+    <text x="60" y="146">Broadband</text>
+    <text x="60" y="165">source</text>
+    <text x="145" y="266">Collimator</text>
+    <text x="189" y="69">Transmission</text>
+    <text x="189" y="88">grating</text>
+    <text x="295" y="69">Focusing</text>
+    <text x="295" y="88">lens</text>
+    <text x="380" y="69">Exit</text>
+    <text x="380" y="88">slit</text>
+    <text x="425" y="253">Collimator</text>
+    <text x="521" y="253">Sample</text>
+    <text x="627" y="253">Detector</text>
+  </g>
+  <g id="intensity-ratio">
+    <path d="M680 44V262" stroke="#a0b5bd" stroke-width="1.2"/>
+    <g font-size="16">
+      <text x="702" y="85">Blank</text><text x="702" y="119">Sample</text>
+    </g>
+    <g font-size="22" font-family="Georgia, serif" text-anchor="middle">
+      <text x="851" y="85"><tspan font-style="italic">I</tspan>₀(λ)</text>
+      <text x="851" y="119"><tspan font-style="italic">I</tspan>(λ)</text>
+      <text x="753" y="199"><tspan font-style="italic">A</tspan>(λ) = log₁₀</text>
+      <text x="851" y="181"><tspan font-style="italic">I</tspan>₀(λ)</text>
+      <path d="M823 192H879" fill="none" stroke="#1b404c" stroke-width="1.6"/>
+      <text x="851" y="218"><tspan font-style="italic">I</tspan>(λ)</text>
+    </g>
+  </g>
+  <g id="note">
+    <path d="M10 288H889" stroke="#8ba3ab" stroke-width="1.3"/>
+    <text x="10" y="311" font-size="15" font-style="italic">Illustrative schematic · One diffraction order shown</text>
+    <text x="889" y="311" text-anchor="end">Use the same optical path for both scans</text>
+  </g>
+</svg>

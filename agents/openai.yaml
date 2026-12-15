@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研论文绘图与审图"
+  short_description: "按研究方向和论文主张选择方法图与结果图风格，整合插画、实测数据和矢量排版"
+  default_prompt: "使用 $author-scientific-figures 先判断论文方向和核心贡献，参考同领域论文分别选择方法图与结果图的画法，按最终栏宽核验并提供可编辑审阅稿。"
